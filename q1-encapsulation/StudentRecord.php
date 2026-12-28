@@ -14,7 +14,6 @@ class StudentRecord
         if (!preg_match('/^\d{8}\z/', $studentId)) {
             throw new InvalidArgumentException('Student ID must be exactly 8 digits.');
         }
-        // Reuse the setter so the first name is checked too
         $this->setName($name);
     }
 
