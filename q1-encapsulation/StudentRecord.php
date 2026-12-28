@@ -10,7 +10,7 @@ class StudentRecord
         public readonly string $studentId,
         private string $name
     ) {
-        // \d{8} means exactly 8 digits; \z means nothing may follow them
+        // \d{8} means exactly 8 digits; \z means nothing must follow them
         if (!preg_match('/^\d{8}\z/', $studentId)) {
             throw new InvalidArgumentException('Student ID must be exactly 8 digits.');
         }
