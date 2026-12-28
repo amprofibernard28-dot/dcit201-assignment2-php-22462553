@@ -2,7 +2,7 @@
 
 **Name:** Bernard Amprofi
 **Student ID:** 22462553
-**Repository:** https://github.com/YOUR-USERNAME/dcit201-assignment2-php-22462553
+**Repository:** https://github.com/amprofibernard28-dot/dcit201-assignment2-php-22462553
 
 ## How to run
 
@@ -128,4 +128,4 @@ To add a gift voucher, I would write a new class, such as `GiftVoucher implement
 
 ## AI use statement
 
-I used Claude (an AI tool by Anthropic) to write the code, the test programs and the drafts of the answers in this README.
+I used Claude (an AI tool) to help understand why overriding `getSku()` in `FoodItem` gives an error.
